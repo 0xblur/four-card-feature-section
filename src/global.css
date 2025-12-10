@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+:root {
+  font-size: 16px;
+}
+
+@layer base {}
+
+@layer components {}
