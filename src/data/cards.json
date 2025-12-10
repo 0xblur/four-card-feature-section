@@ -1,0 +1,48 @@
+[
+  {
+    "id": 1,
+    "title": "Team Builder",
+    "subtitle": "Scans our talent network to create the optimal team for your project",
+    "color": "border-t-red-500",
+    "icon": {
+      "src": "./assets/images/icon-team-builder.svg",
+      "alt": "Red house in front of a browser windows"
+    },
+    "col": "col-start-2",
+    "row": "row-start-1"
+  },
+  {
+    "id": 2,
+    "title": "Supervisor",
+    "subtitle": "Monitors activity to identify project roadblocks",
+    "color": "border-t-cyan-500",
+    "icon": {
+      "src": "./assets/images/icon-supervisor.svg",
+      "alt": "Cyan magnifying glass with an eye inside"
+    },
+    "row": "row-start-2"
+  },
+  {
+    "id": 3,
+    "title": "Karma",
+    "subtitle": "Regularly evaluates our talent to ensure quality",
+    "color": "border-t-yellow-500",
+    "icon": {
+      "src": "./assets/images/icon-karma.svg",
+      "alt": "Yellow lightbulb"
+    },
+    "col": "col-start-2",
+    "row": "row-start-3"
+  },
+  {
+    "id": 4,
+    "title": "Calculator",
+    "subtitle": "Uses data from past projects to provide better delivery estimates",
+    "color": "border-t-blue-500",
+    "icon": {
+      "src": "./assets/images/icon-calculator.svg",
+      "alt": "Blue computer monitor"
+    },
+    "row": "row-start-2"
+  }
+]
