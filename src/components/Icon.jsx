@@ -1,5 +1,7 @@
-export default function Icon({ src, alt }) {
+export default function Icon({ sprite, alt, id }) {
   return (
-    <img src={src} alt={alt} />
+    <svg alt={alt} width="64" height="64">
+      <use href={`${sprite}#icon-${id}`} />
+    </svg >
   )
 }
