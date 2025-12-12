@@ -1,9 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,400;0,600;1,200;1,400;1,600&display=swap');
 @import "tailwindcss";
 
 :root {
-  font-size: 16px;
+  font-size: 15px;
+}
+
+@theme {
+  --font-body: "Poppins", "system-ui", sans-serif;
+  --color-primary: hsl(234, 12%, 34%);
+  --color-secondary: hsl(212, 6%, 44%);
+
+  --grid-max-col-count: 3;
+  --grid-min-col-size: 320px;
+  --grid-gap: 1rem;
+
+  /* calculations */
+  --grid-col-size-calc: calc((100% - var(--grid-gap) * var(--grid-max-col-count)) / var(--grid-max-col-count));
 }
 
 @layer base {}
 
-@layer components {}
+@utility grid-cols-flexible {
+  grid-template-columns: repeat(auto-fit, minmax(var(--grid-col-size-calc), 1frpx));
+}
