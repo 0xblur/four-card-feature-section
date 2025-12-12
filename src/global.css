@@ -6,6 +6,9 @@
 }
 
 @theme {
+  --text-header: clamp(2rem, 2vw + 1.25rem, 3.5rem);
+  --text-subheader: clamp(1.125rem, 0.15vw + 1.125rem, 2rem);
+  --text-card-header: clamp(1.25rem, 0.5vw + 1.25rem, 2.75rem);
   --font-body: "Poppins", "system-ui", sans-serif;
   --color-primary: hsl(234, 12%, 34%);
   --color-secondary: hsl(212, 6%, 44%);
@@ -21,5 +24,5 @@
 @layer base {}
 
 @utility grid-cols-flexible {
-  grid-template-columns: repeat(auto-fit, minmax(var(--grid-col-size-calc), 1frpx));
+  grid-template-columns: repeat(auto-fit, minmax(max(320px, var(--grid-col-size-calc)), 420px));
 }
