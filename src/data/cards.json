@@ -1,6 +1,6 @@
 [
   {
-    "id": 1,
+    "id": "team",
     "title": "Team Builder",
     "subtitle": "Scans our talent network to create the optimal team for your project",
     "color": "border-t-red-500",
@@ -12,7 +12,7 @@
     "row": "md:row-start-1 md:row-end-3"
   },
   {
-    "id": 2,
+    "id": "super",
     "title": "Supervisor",
     "subtitle": "Monitors activity to identify project roadblocks",
     "color": "border-t-cyan-500",
@@ -24,7 +24,7 @@
     "row": "md:row-start-2 md:row-end-4"
   },
   {
-    "id": 3,
+    "id": "karma",
     "title": "Karma",
     "subtitle": "Regularly evaluates our talent to ensure quality",
     "color": "border-t-yellow-500",
@@ -36,7 +36,7 @@
     "row": "md:row-start-3 md:row-end-5"
   },
   {
-    "id": 4,
+    "id": "calc",
     "title": "Calculator",
     "subtitle": "Uses data from past projects to provide better delivery estimates",
     "color": "border-t-blue-500",
