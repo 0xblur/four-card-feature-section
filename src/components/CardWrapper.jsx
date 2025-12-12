@@ -7,7 +7,8 @@ function CardWrapper({ cards }) {
   })
 
   return (
-    <div className="card_wrapper grid grid-cols-3 grid-rows-4 gap-8">
+    <div className="card_wrapper grid w-full md:grid-rows-4 gap-8 mt-16
+                    min-w-[375px] grid-cols-flexible px-8 pb-16 justify-center md:grid-cols-[repeat(3,min(375px, 1fr))]">
       {cardList}
     </div>
   )
